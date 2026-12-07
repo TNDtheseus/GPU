@@ -31,7 +31,7 @@ static double* generate_matrix_with_rank(int n, int target_rank) {
 static int matrix_rank_cpu(double* A, int n) {
     int rank = 0;
     for (int col = 0; col < n && rank < n; col++) {
-        // Поиск главного элемента по столбцу (partial pivoting)
+        // Поиск главного элемента по столбцу
         int pivot_row = rank;
         double max_val = fabs(A[rank * n + col]);
         for (int r = rank + 1; r < n; r++) {

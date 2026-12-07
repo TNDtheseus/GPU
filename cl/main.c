@@ -31,6 +31,7 @@ int main(void) {
     int choice = -1;
     while (choice != 0) {
         printf("1 - Matrix Rank (CPU)\n");
+        printf("2 - Matrix Rank (GPU)\n");
         printf("0 - Exit\n");
         printf("Select option: ");
 
@@ -42,6 +43,7 @@ int main(void) {
 
         switch (choice) {
         case 1: run_matrix_cpu_only(); break;
+        case 2: run_matrix_gpu_only(); break;
         case 0: break;
         default: printf("Invalid option.\n"); break;
         }

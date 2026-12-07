@@ -19,3 +19,4 @@ cl_kernel build_opencl_kernel(const char* source, const char* kernel_name,
     cl_context* out_ctx, cl_command_queue* out_queue, cl_program* out_prog);
 
 void run_matrix_cpu_only(void);
+void run_matrix_gpu_only(void);
