@@ -33,6 +33,7 @@ int main(void) {
         printf("1 - Matrix Rank (CPU)\n");
         printf("2 - Matrix Rank (GPU)\n");
         printf("3 - SHA-512 Bruteforce (CPU)\n");
+        printf("4 - SHA-512 Bruteforce (GPU)\n");
         printf("0 - Exit\n");
         printf("Select option: ");
 
@@ -46,6 +47,7 @@ int main(void) {
         case 1: run_matrix_cpu_only(); break;
         case 2: run_matrix_gpu_only(); break;
         case 3: run_sha512_cpu_only(); break;
+        case 4: run_sha512_gpu_only(); break;
         case 0: break;
         default: printf("Invalid option.\n"); break;
         }

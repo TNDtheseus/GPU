@@ -21,3 +21,4 @@ cl_kernel build_opencl_kernel(const char* source, const char* kernel_name,
 void run_matrix_cpu_only(void);
 void run_matrix_gpu_only(void);
 void run_sha512_cpu_only(void);
+void run_sha512_gpu_only(void);
